@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rabt": {
+      "type": "http",
+      "url": "https://api.rabt.systems/mcp"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "rabt-mcp",
+  "version": "1.0.0",
+  "description": "Rabt customer service: read and reply to WhatsApp, Instagram, X, TikTok, email, calls and web chat tickets.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "rabt": {
+      "httpUrl": "https://api.rabt.systems/mcp",
+      "oauth": {
+        "enabled": true,
+        "clientId": "https://raw.githubusercontent.com/rabt-systems/rabt-mcp/main/oauth/gemini-cli.json",
+        "scopes": ["tickets:read"]
+      }
+    }
+  }
+}

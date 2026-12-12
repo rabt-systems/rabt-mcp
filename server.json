@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "systems.rabt/rabt",
+  "title": "Rabt",
+  "description": "Answer customers on WhatsApp, Instagram, X, TikTok, email, calls and web chat from Rabt.",
+  "version": "1.0.0",
+  "websiteUrl": "https://rabt.systems/en/developers",
+  "icons": [{"src": "https://api.rabt.systems/icon.png", "mimeType": "image/png"}],
+  "remotes": [{"type": "streamable-http", "url": "https://api.rabt.systems/mcp"}]
+}
