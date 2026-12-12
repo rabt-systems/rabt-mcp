@@ -55,4 +55,4 @@ Published in the official MCP Registry as `systems.rabt/rabt` ([server.json](ser
 - Developer docs: https://rabt.systems/en/developers
 - Privacy policy: https://rabt.systems/en/legal/privacy
 - Terms: https://rabt.systems/en/legal/terms
-- Support: support@rabt.systems
+- Support: info@rabt.systems
