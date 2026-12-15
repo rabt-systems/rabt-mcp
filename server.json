@@ -3,8 +3,22 @@
   "name": "systems.rabt/rabt",
   "title": "Rabt",
   "description": "Answer customers on WhatsApp, Instagram, X, TikTok, email, calls and web chat from Rabt.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://rabt.systems/en/developers",
-  "icons": [{"src": "https://api.rabt.systems/icon.png", "mimeType": "image/png"}],
-  "remotes": [{"type": "streamable-http", "url": "https://api.rabt.systems/mcp"}]
+  "icons": [
+    {
+      "src": "https://api.rabt.systems/icon.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.rabt.systems/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/rabt-systems/rabt-mcp",
+    "source": "github"
+  }
 }
